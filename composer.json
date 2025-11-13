@@ -1,0 +1,21 @@
+{
+    "name": "paytr/paytr-php",
+    "description": "PayTR PHP Library",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Hasan Yüksektepe",
+            "email": "hasanhasokeyk@hotmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Paytr\\": "src/",
+            "Paytr\\Modules\\": "src/modules/"
+        }
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    }
+}
